@@ -16,6 +16,7 @@
 - freebsd-15.1
 - macos-homebrew
 - opensuse-16.0
+- opensuse-16.1
 - opensuse-tumbleweed
 - ubuntu-22.04
 - ubuntu-24.04
@@ -99,6 +100,8 @@
 | macos-homebrew | arm64 | 5.5 | dev | No | No |
 | opensuse-16.0 | amd64 | 4.14 | dev | No | No |
 | opensuse-16.0 | amd64 | 5.5 | dev | No | No |
+| opensuse-16.1 | amd64 | 4.14 | dev | No | No |
+| opensuse-16.1 | amd64 | 5.5 | dev | No | No |
 | opensuse-tumbleweed | amd64 | 4.14 | dev | No | No |
 | opensuse-tumbleweed | amd64 | 5.5 | dev | No | No |
 | ubuntu-22.04 | amd64 | 4.14 | dev | No | No |

@@ -22,10 +22,10 @@ depends: [
   "current_ocluster"
   "current_docker"
   "current_github"
-  "dockerfile" {= "8.4.7"}
-  "dockerfile-opam" {= "8.4.7"}
+  "dockerfile" {= "8.4.8"}
+  "dockerfile-opam" {= "8.4.8"}
   "obuilder-spec"
-  "ocaml-version" {= "4.1.5"}
+  "ocaml-version" {= "4.1.6"}
   "prometheus-app" {>= "2.0"}
   "cmdliner" {>= "1.1.0"}
   "lwt"
