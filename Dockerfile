@@ -5,13 +5,13 @@ RUN cd ~/opam-repository && git fetch origin master && git reset --hard a13549b6
 COPY --chown=opam opam-repo-ci-service.opam opam-repo-ci-api.opam opam-ci-check.opam /src/
 WORKDIR /src
 RUN opam option --global solver=builtin-0install
-RUN opam pin add -yn current.dev         "https://github.com/mtelvers/ocurrent.git#09441531bcc77045478a03cc42b355ea72e19dba" && \
-    opam pin add -yn current_web.dev     "https://github.com/mtelvers/ocurrent.git#09441531bcc77045478a03cc42b355ea72e19dba" && \
-    opam pin add -yn current_git.dev     "https://github.com/mtelvers/ocurrent.git#09441531bcc77045478a03cc42b355ea72e19dba" && \
-    opam pin add -yn current_github.dev  "https://github.com/mtelvers/ocurrent.git#09441531bcc77045478a03cc42b355ea72e19dba" && \
-    opam pin add -yn current_docker.dev  "https://github.com/mtelvers/ocurrent.git#09441531bcc77045478a03cc42b355ea72e19dba" && \
-    opam pin add -yn current_slack.dev   "https://github.com/mtelvers/ocurrent.git#09441531bcc77045478a03cc42b355ea72e19dba" && \
-    opam pin add -yn current_rpc.dev     "https://github.com/mtelvers/ocurrent.git#09441531bcc77045478a03cc42b355ea72e19dba"
+RUN opam pin add -yn current.dev         "https://github.com/mtelvers/ocurrent.git#7e3a96393a9953a4dc0b77cbce02bad41b4eef9c" && \
+    opam pin add -yn current_web.dev     "https://github.com/mtelvers/ocurrent.git#7e3a96393a9953a4dc0b77cbce02bad41b4eef9c" && \
+    opam pin add -yn current_git.dev     "https://github.com/mtelvers/ocurrent.git#7e3a96393a9953a4dc0b77cbce02bad41b4eef9c" && \
+    opam pin add -yn current_github.dev  "https://github.com/mtelvers/ocurrent.git#7e3a96393a9953a4dc0b77cbce02bad41b4eef9c" && \
+    opam pin add -yn current_docker.dev  "https://github.com/mtelvers/ocurrent.git#7e3a96393a9953a4dc0b77cbce02bad41b4eef9c" && \
+    opam pin add -yn current_slack.dev   "https://github.com/mtelvers/ocurrent.git#7e3a96393a9953a4dc0b77cbce02bad41b4eef9c" && \
+    opam pin add -yn current_rpc.dev     "https://github.com/mtelvers/ocurrent.git#7e3a96393a9953a4dc0b77cbce02bad41b4eef9c"
 RUN opam pin add -yn ocluster-api.0.3.0 "https://github.com/mtelvers/ocluster.git#7da0d7662c51b1959bd06c9dc3e1afc9431c7df1"
 RUN opam install -y --deps-only .
 ADD --chown=opam . .
